@@ -11,7 +11,7 @@
 I build data pipelines and AI agents that companies can **trust and audit**.
 
 - **Now:** AI Data Engineer Intern @ Citizens Bank, building multi-agent AI governance (cut architecture review time **25%**)
-- **Before:** data engineering consulting @ Corsair and Melanin Meetups · DataFest runner-up
+- **Before:** data engineering consulting @ Corsair and Melanin Meetups · External VP @ UCLA Data Resolution · DataFest runner-up
 - **Below:** my pinned projects, each with results up front
 
 ---
